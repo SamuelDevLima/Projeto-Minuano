@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscrição - Escoteiros</title>
+  <link rel="stylesheet" href="CSS/Contato.css">
+  <link rel="icon" type="image/png" href="IMG/img-LOGO-ESCOT.png">
+</head>
+
+<body>
+  <!-- Barra de navegação (manteve exatamente do Contato.html) -->
+  <nav>
+    <img src="IMG/img-LOGO-ESCOT.png" alt="Logo Escoteiros" width="50" height="50">
+    <div class="nav-links">
+      <a href="Home.html">Home</a> |
+      <a href="QuemSomos.html">Quem somos</a> |
+      <a href="#">Escotismo</a> |
+      <a href="#">Ramos</a> |
+      <a href="#">Nossas Atividades</a> |
+      <a href="Documento.html">Documentos</a> |
+      <a href="#">Empresas Amigas</a> |
+      <a href="#">Doe Agora</a> |
+    </div>
+    <div class="auth-buttons">
+      <a href="Login.html" class="btn-login">Login</a>
+      <a href="Cadastro.html" class="btn-register">Cadastre-se</a>
+    </div>
+  </nav>
+
+  <hr>
+
+  <h2 class="form-title">Inscrição para ser escoteiro</h2>
+
+  <!-- OBS: action aponta para a rota do backend que vou sugerir logo abaixo -->
+  <form id="inscricaoForm" action="/api/inscricao" method="post">
+
+    <!-- Nome completo da criança -->
+    <label for="nome_crianca">Nome completo da criança:</label><br>
+    <input type="text" id="nome_crianca" name="nome_crianca" required><br><br>
+
+    <!-- Nome do pai/mãe/responsável -->
+    <label for="nome_pai">Nome do pai / responsável:</label><br>
+    <input type="text" id="nome_pai" name="nome_pai" required><br><br>
+
+    <!-- Email do pai -->
+    <label for="email_pai">E-mail do pai / responsável:</label><br>
+    <input type="email" id="email_pai" name="email_pai" required><br><br>
+
+    <!-- Telefone -->
+    <legend>Telefone:</legend>
+    <div class="telefone-container">
+      <label for="ddd">DDD:</label>
+      <input type="text" id="ddd" name="ddd" maxlength="2" size="2" required>
+
+      <label for="numero">Número:</label>
+      <input type="text" id="numero" name="numero" maxlength="9" size="9" required>
+    </div>
+
+    <br>
+
+    <!-- Data de nascimento da criança -->
+    <label for="data_nascimento">Data de nascimento da criança:</label><br>
+    <input type="date" id="data_nascimento" name="data_nascimento" required><br><br>
+
+    <!-- Observação (telefone de contato alternativo, como na imagem) -->
+    <p><strong>Observação:</strong> Caso queira, autorize o contato pelo telefone: (11) 98103-3689</p>
+
+    <!-- Botão -->
+    <button type="submit">Enviar inscrição</button>
+  </form>
+
+  <footer>
+    <!-- (rodapé idêntico ao Contato.html) -->
+    <div>
+      <section>
+        <h3>17° Grupo de Escoteiros Miraflores</h3>
+        <address>
+          Av. Waldemar Tietz, 1154<br>
+          São Paulo - SP
+        </address>
+        <p>Email: <a href="mailto:contato@escoteiros.com">contato@escoteiros.com</a></p>
+        <p>Telefone: <a href="tel:+5511999999999">(11) 99999-9999</a></p>
+      </section>
+      <section>
+        <h4>Redes Sociais</h4>
+        <nav>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+          </ul>
+        </nav>
+      </section>
+    </div>
+  </footer>
+
+  <script src="JS/Formula.js"></script>
+</body>
+
+</html>
